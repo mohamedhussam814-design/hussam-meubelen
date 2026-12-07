@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hussam voor Meubelen</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Hussam voor Meubelen home">
+      <span class="brand-mark">H</span>
+      <span><strong>HUSSAM</strong><small>VOOR MEUBELEN</small></span>
+    </a>
+    <nav aria-label="Hoofdmenu">
+      <a href="#collections" data-i18n="collections">Collecties</a>
+      <a href="#about" data-i18n="about">Over ons</a>
+    </nav>
+    <div class="actions">
+      <select id="language" aria-label="Taal">
+        <option value="nl">NL</option>
+        <option value="en">EN</option>
+        <option value="ar">عربي</option>
+      </select>
+      <button class="cart-button" id="cartButton" aria-label="Winkelwagen">🛒 <span id="cartCount">0</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow" data-i18n="eyebrow">MODERN • TIJDLOOS • COMFORTABEL</p>
+        <h1 data-i18n="heroTitle">Maak van huis<br />uw favoriete plek</h1>
+        <p data-i18n="heroText">Ontdek meubels die perfect passen bij uw stijl en dagelijks leven.</p>
+        <a class="primary-button" href="#collections" data-i18n="shopNow">Bekijk collectie</a>
+      </div>
+    </section>
+
+    <section class="payment-strip" aria-label="Betaalopties">
+      <span data-i18n="payLater">Betaal later</span>
+      <strong class="klarna">Klarna.</strong>
+      <span data-i18n="or">of direct veilig betalen met</span>
+      <strong class="ideal">iDEAL</strong>
+    </section>
+
+    <section class="collections" id="collections">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow" data-i18n="discover">ONZE COLLECTIES</p>
+          <h2 data-i18n="furnitureForEveryRoom">Meubels voor elke ruimte</h2>
+        </div>
+      </div>
+      <div class="filters" id="filters">
+        <button class="active" data-filter="all" data-i18n="all">Alles</button>
+        <button data-filter="banken" data-i18n="banken">Banken</button>
+        <button data-filter="stoelen" data-i18n="stoelen">Stoelen</button>
+        <button data-filter="slaapkamer" data-i18n="slaapkamer">Slaapkamer</button>
+        <button data-filter="matrassen" data-i18n="matrassen">Matrassen</button>
+        <button data-filter="kasten" data-i18n="kasten">Kleerkasten</button>
+      </div>
+      <div class="grid" id="productGrid"></div>
+    </section>
+
+    <section class="about" id="about">
+      <div>
+        <p class="eyebrow" data-i18n="ourPromise">ONZE BELofte</p>
+        <h2 data-i18n="qualityPromise">Kwaliteit die lang meegaat</h2>
+      </div>
+      <p data-i18n="promiseText">Bij Hussam combineren wij tijdloos design, dagelijks comfort en zorgvuldig geselecteerde materialen.</p>
+    </section>
+  </main>
+
+  <aside class="cart" id="cart" aria-hidden="true">
+    <div class="cart-header"><h2 data-i18n="cart">Winkelwagen</h2><button id="closeCart" aria-label="Sluiten">×</button></div>
+    <div id="cartItems"></div>
+    <div class="cart-footer">
+      <div class="total"><span data-i18n="total">Totaal</span><strong id="cartTotal">€0</strong></div>
+      <button class="checkout-button" data-i18n="checkout">Naar afrekenen</button>
+    </div>
+  </aside>
+  <div class="overlay" id="overlay"></div>
+
+  <footer>
+    <strong>HUSSAM</strong>
+    <span data-i18n="footer">Meubelen voor een mooi thuis.</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
